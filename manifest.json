@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "id": "clawd-400",
+  "name": "Clawd 400 像素动图包",
+  "version": "1.0.0",
+  "description": "400 个 Clawd（Claude Code 吉祥物）透明背景像素动图（480×480），按场景主题分为 8 类。原作者：风花叶 (khiqwq/clawd-400)，遵循 CC BY 4.0 协议。",
+  "tags": [
+    "clawd",
+    "pixel-art",
+    "gif",
+    "animated",
+    "dev",
+    "cute"
+  ],
+  "categories": {
+    "video": {
+      "description": "视频重现（Video loops）：料理、听歌、太空漫游等动态循环场景"
+    },
+    "summer": {
+      "description": "夏日篇（Summer）：海边、西瓜、游泳、夏日清凉互动场景"
+    },
+    "emotions": {
+      "description": "情绪（Feelings）：开心、委屈、震惊、害羞、生气、思考等情绪表达"
+    },
+    "life": {
+      "description": "日常（Daily life）：吃饭、睡觉、喝咖啡、摸鱼、日常互动等生活场景"
+    },
+    "dev": {
+      "description": "编程（Coding）：写代码、修 Bug、部署、加班、Git/终端工作流等技术场景"
+    },
+    "sports": {
+      "description": "运动（Sports）：跑步、球类、健身、竞技等运动场景"
+    },
+    "costumes": {
+      "description": "角色扮演（Costumes）：各种职业、节日服饰与趣味变装造型"
+    },
+    "seasons": {
+      "description": "节日季节（Seasons）：春夏秋冬四季变化与节日庆祝场景"
+    }
+  }
+}
